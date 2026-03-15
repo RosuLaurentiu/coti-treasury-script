@@ -94,7 +94,7 @@ export async function submitSnapshotOnchain(snapshot) {
     address: config.contractAddress,
     abi: treasurySnapshotStoreAbi,
     functionName: "saveSnapshot",
-    account: account.address,
+    account,
     args: [
       snapshot.day,
       snapshot.capturedAtUnix,
